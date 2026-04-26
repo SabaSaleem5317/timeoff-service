@@ -1,0 +1,49 @@
+{
+  "employees": [
+    {
+      "externalId": "E001",
+      "name": "Alice Carter",
+      "email": "alice.carter@example.com",
+      "managerExternalId": "M001",
+      "homeLocationId": "US",
+      "hireDate": "2022-03-15"
+    },
+    {
+      "externalId": "E002",
+      "name": "Ben Diaz",
+      "email": "ben.diaz@example.com",
+      "managerExternalId": "M001",
+      "homeLocationId": "US",
+      "hireDate": "2023-09-01"
+    },
+    {
+      "externalId": "E003",
+      "name": "Chika Okafor",
+      "email": "chika.okafor@example.com",
+      "managerExternalId": "M002",
+      "homeLocationId": "UK",
+      "hireDate": "2021-06-20"
+    },
+    {
+      "externalId": "M001",
+      "name": "Maya Lopez",
+      "email": "maya.lopez@example.com",
+      "managerExternalId": null,
+      "homeLocationId": "US",
+      "hireDate": "2019-01-10"
+    },
+    {
+      "externalId": "M002",
+      "name": "Marco Rossi",
+      "email": "marco.rossi@example.com",
+      "managerExternalId": null,
+      "homeLocationId": "UK",
+      "hireDate": "2018-11-04"
+    }
+  ],
+  "balances": [
+    { "employeeExternalId": "E001", "locationId": "US", "accruedDays": 15 },
+    { "employeeExternalId": "E002", "locationId": "US", "accruedDays": 10 },
+    { "employeeExternalId": "E003", "locationId": "UK", "accruedDays": 12 }
+  ]
+}

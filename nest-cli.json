@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/timeoff-service/src",
+  "monorepo": true,
+  "root": "apps/timeoff-service",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": false,
+    "tsConfigPath": "apps/timeoff-service/tsconfig.app.json"
+  },
+  "projects": {
+    "timeoff-service": {
+      "type": "application",
+      "root": "apps/timeoff-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/timeoff-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/timeoff-service/tsconfig.app.json",
+        "assets": [
+          { "include": "employees/fixtures/*.json", "outDir": "dist/apps/timeoff-service" }
+        ]
+      }
+    },
+    "hcm-mock": {
+      "type": "application",
+      "root": "apps/hcm-mock",
+      "entryFile": "main",
+      "sourceRoot": "apps/hcm-mock/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/hcm-mock/tsconfig.app.json"
+      }
+    },
+    "contracts": {
+      "type": "library",
+      "root": "libs/contracts",
+      "entryFile": "index",
+      "sourceRoot": "libs/contracts/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/contracts/tsconfig.lib.json"
+      }
+    }
+  }
+}
